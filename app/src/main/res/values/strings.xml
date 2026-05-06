@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Maps Demo App</string>
+    <string name="tab_google_maps">Google Maps</string>
+    <string name="tab_mapbox">Mapbox</string>
+</resources>

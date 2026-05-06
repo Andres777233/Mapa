@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.MapsDemoApp" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
